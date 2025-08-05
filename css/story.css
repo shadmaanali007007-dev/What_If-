@@ -1,0 +1,51 @@
+body {
+  font-family: sans-serif;
+  padding: 2rem;
+  background: #fafafa;
+  color: #333;
+}
+
+/* Header */
+header {
+  background-color: #111;
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 1.5rem;
+  color: #00ffc8;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav a {
+  margin-left: 1.5rem;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: #00ffc8;
+}
+header h1 {
+  color: #008080;
+  margin-bottom: 1rem;
+}
+
+section {
+  margin-top: 1.5rem;
+  line-height: 1.6;
+}
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #1f1f1f;
+  color: white;
+}
